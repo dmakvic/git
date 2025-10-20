@@ -1,0 +1,17 @@
+[33mcommit 207d7c5241d0ab2b26a32d879f06cfd3cb2c15db[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: David Makvić <davidmakvic12@gmail.com>
+Date:   Mon Oct 20 20:08:01 2025 +0200
+
+    Add script.js
+
+[33mcommit 1fcb60e83e9d5532e2c1c58a0ff12caca5002c7d[m
+Author: David Makvić <davidmakvic12@gmail.com>
+Date:   Mon Oct 20 20:06:43 2025 +0200
+
+    Add style.css
+
+[33mcommit 9e7815c4acc3d6fc8e68a74d8cdb98c70facf1c6[m
+Author: David Makvić <davidmakvic12@gmail.com>
+Date:   Mon Oct 20 19:56:07 2025 +0200
+
+    Add index.html
