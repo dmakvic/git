@@ -1,4 +1,9 @@
 body {
-    background-color: green;
+    background-color: blue;
     color: aqua;
+}
+
+.text{
+    font-weight: 900;
+    font-family: 'Times New Roman', Times, serif;
 }
